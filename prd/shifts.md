@@ -11,3 +11,6 @@ Saturdays: two shifts, 8:00 to 12:00 and 12:00 to 16:00, 6 volunteers each.
 
 open question for Priya
 <!-- sources: ["Discovery revision 12","Monday’s chat"] -->
+
+The kitchen posts the week on Friday.
+<!-- sources: ["This chat"] -->
